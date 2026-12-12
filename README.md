@@ -1,6 +1,8 @@
 # Распоред за испити
 
 Flutter апликација за приказ на распоредот на испити.
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/4f690eb6-3cd1-48df-b742-b3d1553e3e31" />
+
 
 ## Функционалности
 
